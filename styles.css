@@ -1,0 +1,64 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #172033;
+  background: #f4f7fb;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 36rem;
+  margin: 3rem auto;
+  padding: 0 1rem;
+}
+
+form,
+.session {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+  background: white;
+  box-shadow: 0 0.25rem 1rem rgb(23 32 51 / 8%);
+}
+
+.warning {
+  padding: 0.75rem;
+  border-left: 0.25rem solid #9a6700;
+  background: #fff8d8;
+}
+
+input,
+select,
+button {
+  min-height: 2.75rem;
+  font: inherit;
+}
+
+.consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  line-height: 1.35;
+}
+
+.consent input {
+  min-height: auto;
+  margin-top: 0.2rem;
+}
+
+button {
+  border: 0;
+  border-radius: 0.4rem;
+  padding: 0.65rem 1rem;
+  color: white;
+  background: #175cd3;
+  cursor: pointer;
+}
+
+#revoke-button {
+  background: #b42318;
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Consent Location Sharing</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main>
+      <h1>Consent Location Sharing</h1>
+      <p class="warning">This prototype shares location only after explicit consent. It does not look up a person's location from a phone number.</p>
+
+      <form id="share-form">
+        <label for="recipient">Recipient name</label>
+        <input id="recipient" name="recipient" autocomplete="off" required maxlength="80" placeholder="Enter a person you trust">
+
+        <label for="duration">Share for</label>
+        <select id="duration" name="duration">
+          <option value="15">15 minutes</option>
+          <option value="30">30 minutes</option>
+          <option value="60">60 minutes</option>
+        </select>
+
+        <label class="consent">
+          <input id="consent" name="consent" type="checkbox" required>
+          I am the device owner or have permission, and I explicitly consent to share my location.
+        </label>
+
+        <button id="start-button" type="submit">Start sharing</button>
+      </form>
+
+      <section id="session" class="session" hidden aria-live="polite">
+        <h2>Sharing is active</h2>
+        <p id="session-details"></p>
+        <p id="location-details"></p>
+        <button id="revoke-button" type="button">Stop sharing now</button>
+      </section>
+
+      <p id="status" role="status"></p>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
